@@ -7,8 +7,10 @@
       "source": "raw",
       "text_body": [],
       "html_body": [],
-      "attachments": [],
-      "has_attachments": false
+      "attachments": [
+        0
+      ],
+      "has_attachments": true
     }
   ],
   "parts": [
@@ -16,14 +18,13 @@
       "id": 0,
       "message": 0,
       "parent": null,
-      "kind": "multipart",
-      "children": [],
+      "kind": "text",
       "encoding": "none",
-      "flags": [
-        "missing_delimiter"
+      "flags": [],
+      "roles": [
+        "attachment"
       ],
-      "roles": [],
-      "role": "container",
+      "role": "attachment",
       "offset_header": 0,
       "offset_body": 58,
       "offset_end": 87,
@@ -46,7 +47,9 @@
           "offset_start": 13,
           "offset_end": 56
         }
-      ]
+      ],
+      "text": "--------------related\r\ntext\r\n",
+      "decode_problems": []
     }
   ]
 }
